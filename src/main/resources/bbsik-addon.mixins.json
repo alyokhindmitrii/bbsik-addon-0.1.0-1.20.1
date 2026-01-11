@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "afegor.bbsik.addon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "UIGeneralFormPanelMixin",
+    "MinecraftClientDisconnectMixin",
+    "ModelFormRendererMixin",
+    "ModelManagerReloadMixin",
+    "PoseTransformWeightMixin",
+    "UIPoseFactoryEditorWeightMixin",
+    "UIPoseEditorWeightMixin",
+    "UIPoseKeyframeFactoryWeightMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

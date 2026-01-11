@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "bbsik-addon",
+  "version": "${version}",
+  "name": "BBSIK Addon",
+  "description": "Addon for BBS mod (via mixins)",
+  "authors": [
+    "Afegor"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "afegor.bbsik.addon.BBSIKAddon"
+    ]
+  },
+  "mixins": [
+    "bbsik-addon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "=1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "bbs": "*"
+  }
+}

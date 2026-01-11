@@ -1,0 +1,12 @@
+Snapshot note (pre pole-vector implementation)
+
+This workspace folder is not a Git repository (no .git found), so rollback via commit/tag is not available.
+
+Rollback plan:
+- Before applying pole-vector changes, copy the following files from your backup (or from a prior zip):
+  - src/main/java/afegor/bbsik/addon/ik/IKBoneEntry.java
+  - src/client/java/afegor/bbsik/addon/ui/ik/UIIKSection.java
+  - src/client/java/afegor/bbsik/addon/ik/runtime/IKRuntime.java
+
+Tip:
+- If you want easy rollback, initialize git in this folder (git init) and commit current state before we proceed.

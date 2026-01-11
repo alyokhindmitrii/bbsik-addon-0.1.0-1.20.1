@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+logs/
+*.log
+*.iml
+.idea/
+.vscode/
+out/
+
+# If you drop local jars here for manual testing
+*.jar
